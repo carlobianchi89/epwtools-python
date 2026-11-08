@@ -2,7 +2,7 @@
 
 [![carlobianchi89/epwtools-python MCP server](https://glama.ai/mcp/servers/carlobianchi89/epwtools-python/badges/score.svg)](https://glama.ai/mcp/servers/carlobianchi89/epwtools-python)
 [![epwtools on AI Agents Listing](https://aiagentslisting.com/epwtools/badge.svg)](https://aiagentslisting.com/mcp/epwtools)
-[![M8ven Score](https://m8ven.ai/badge/mcp/carlobianchi89/epwtools-python)](https://m8ven.ai/mcp/carlobianchi89/epwtools-python?s=readme)
+[![M8ven Score](https://m8ven.ai/badge/mcp/carlobianchi89-epwtools-python-w8kls1?v=5312ee113fcecc695a39584fb0286e6a)](https://m8ven.ai/mcp/carlobianchi89-epwtools-python-w8kls1?s=readme)
 
 Python client, command-line tool and MCP server for **[EPW.tools](https://epw.tools)**: EnergyPlus weather files
 (EPW, with DDY design days and STAT summaries) for any location on Earth.
