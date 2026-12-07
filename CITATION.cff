@@ -1,0 +1,22 @@
+# How to cite EPW.tools (audit 2026-11-09 BIZ-8). GitHub shows a "Cite this repository" button from this file.
+# The wording matches the "Citing EPW.tools" box on the About page of the site: keep the two the same.
+# Zenodo record: https://doi.org/10.5281/zenodo.24914562 (GitHub release v0.5.8 of epwtools-python, 2026-12-07).
+cff-version: 1.2.0
+message: "If you use EPW.tools weather files in a paper, a thesis or a report, please cite it as below."
+type: software
+title: "EPW.tools: validated weather files for building simulation from station observations, reanalysis and satellite solar"
+authors:
+  - family-names: Bianchi
+    given-names: Carlo
+url: "https://epw.tools"
+repository-code: "https://github.com/carlobianchi89/epwtools-python"
+keywords:
+  - EnergyPlus
+  - EPW
+  - weather file
+  - building energy simulation
+  - typical meteorological year
+  - future climate
+  - design conditions
+doi: 10.5281/zenodo.24914562
+date-released: "2026-12-07"
